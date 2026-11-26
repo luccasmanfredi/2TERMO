@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <title>Exercícios Grid</title>
+</head>
+<body>
+
+    <h1>Exercício 1</h1>
+
+    <section class="container mt-3">
+
+        <article class="row">
+            <aside class="col-6 border border-white bg-primary text-white">6</aside>
+            <aside class="col-6 border border-white bg-secondary text-white">6</aside>
+        </article>
+        <article class="row">
+            <aside class="col-4 border border-white bg-primary text-white">4</aside>
+            <aside class="col-4 border border-white bg-secondary text-white">4</aside>
+            <aside class="col-4 border border-white bg-success text-white">4</aside>
+        </article>
+        <article class="row">
+            <aside class="col-3 border border-white bg-primary text-white">3</aside>
+            <aside class="col-3 border border-white bg-secondary text-white">3</aside>
+            <aside class="col-3 border border-white bg-success text-white">3</aside>
+        </article>
+        <article class="row">
+            <div class="col-8 border border-white bg-primary text-white">8</div>
+            <div class="col-4 border border-white bg-secondary text-white">4</div>
+        </article>
+        <article class="row">
+            <aside class="col-9 border border-white bg-primary text-white">9</aside>
+            <aside class="col-3 border border-white bg-secondary text-white">3</aside>
+        </article>
+    </section>
+<br>
+    <h1>Exercício 2</h1>
+
+    <section class="container mt-3">
+
+        <article class="col">
+            <aside class="col-12 col-md-6 col-lg-3 border bg-primary text-white">Produção</aside>
+            <aside class="col-12 col-md-6 col-lg-3 border bg-secondary text-white">Qualidade</aside>
+            <aside class="col-12 col-md-6 col-lg-3 border bg-success text-white">Manutenção</aside>
+            <aside class="col-12 col-md-6 col-lg-3 border bg-danger text-white">Logística</aside>
+        </article>
+    </section>
+<br>
+    <h1>Exercício 3</h1>
+
+     <section class="container mt-3">
+
+        <article class="row g-0">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+        </article>
+
+        <article class="row g-2">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+        </article>
+
+        <article class="row g-4">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+        </article>
+
+        <article class="row g-5">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+        </article>
+
+        <article class="row gx-5">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+        </article>
+
+        <article class="row gy-2">
+            <aside class="col-6 bg-primary text-white">Coluna 1</aside>
+            <aside class="col-6 bg-secondary text-white">Coluna 2</aside>
+            <aside class="col-6 bg-success text-white">Coluna 3</aside>
+            <aside class="col-6 bg-danger text-white">Coluna 4</aside>
+        </article>
+
+    </section>
+
+    <h1>Exercício 4</h1>
+    <section class="container mt-3">
+
+        <article class="row">
+            <aside class="col-12 col-lg-8 border bg-primary text-white">
+                Painel principal
+            </aside>
+
+            <aside class="col-12 col-lg-4 border bg-secondary text-white">
+                Indicadores
+            </aside>
+        </article>
+
+    </section>
+<br>
+    <h1>Exercício 5</h1>
+     <section class="container mt-3">
+
+        <h3>Teste de breakpoints</h3>
+
+        <table class="table table-bordered table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>Largura da tela</th>
+                    <th>Breakpoint</th>
+                    <th>Classe</th>
+                    <th>Comportamento</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Abaixo de 576px</td>
+                    <td>Extra pequeno</td>
+                    <td>col-12</td>
+                    <td>Uma coluna por linha</td>
+                </tr>
+
+                <tr>
+                    <td>A partir de 576px</td>
+                    <td>sm</td>
+                    <td>col-sm-*</td>
+                    <td>Ativa o layout para telas pequenas</td>
+                </tr>
+
+                <tr>
+                    <td>A partir de 768px</td>
+                    <td>md</td>
+                    <td>col-md-*</td>
+                    <td>Ativa o layout para telas médias</td>
+                </tr>
+
+                <tr>
+                    <td>A partir de 992px</td>
+                    <td>lg</td>
+                    <td>col-lg-*</td>
+                    <td>Ativa o layout para desktop</td>
+                </tr>
+
+                <tr>
+                    <td>A partir de 1200px</td>
+                    <td>xl</td>
+                    <td>col-xl-*</td>
+                    <td>Ativa o layout para telas grandes</td>
+                </tr>
+
+                <tr>
+                    <td>A partir de 1400px</td>
+                    <td>xxl</td>
+                    <td>col-xxl-*</td>
+                    <td>Ativa o layout para telas muito grandes</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
+</body>
+</html>
