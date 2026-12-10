@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { salvarMaquinas } = require('./aula4');
+// const { salvarMaquinas } = require('./aula4');
 
 const lista = path.join(__dirname, 'maquinas.json');
 
@@ -32,5 +32,5 @@ return true;
 }
 
 // Teste de gravação
-adicionarMaquinaComValidacao({ id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"});
-adicionarMaquinaComValidacao({ id: 5, nome: "Guilhotina Hidraulica", setor: "Corte", status: "operacional"});
+adicionarMaquinaComValidacao({ id: 1, nome: "Torno", setor: "Usinagem", status: "operacional"}); // Deve falhar
+adicionarMaquinaComValidacao({ id: 5, nome: "Guilhotina Hidraulica", setor: "Corte", status: "operacional"}); // Deve funcionar
