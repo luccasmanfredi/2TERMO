@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-// const { salvarMaquinas } = require('./aula4');
+const { salvarMaquinas } = require('./aula4');
 
 const lista = path.join(__dirname, 'maquinas.json');
 
@@ -22,7 +22,7 @@ function adicionarMaquinaComValidacao(novaMaquina) {
 const idJaExiste = maquinas.some((m) => m.id === novaMaquina.id);
 
 if (idJaExiste) {
-    console.error(`[Erro] Operacao cancelada: Ja existe uma maquina com o ID, ${maquina.id}`);
+    console.error(`[Erro] Operacao cancelada: Ja existe uma maquina com o ID ${novaMaquina.id}`);
     return false;
 }
 maquinas.push(novaMaquina);

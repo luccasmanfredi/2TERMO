@@ -14,7 +14,13 @@
   {
     "id": 3,
     "nome": "Prensa 50T",
-    "setor": "Estamparia",
+    "setor": "Prensa 200T Chinellato",
+    "status": "operacional"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina Hidraulica",
+    "setor": "Corte",
     "status": "operacional"
   }
 ]

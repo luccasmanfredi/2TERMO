@@ -19,7 +19,7 @@ const dadosIniciais = [
 ]
 
 
-salvarMaquinas(dadosIniciais);
+// salvarMaquinas(dadosIniciais);
 
 module.exports = {
     salvarMaquinas
