@@ -16,7 +16,7 @@ function salvarMaquinas(maquinas) {
 }
 // Scipt para exclusão de registros.
 function removerMaquina(id) {
-    const maquina = carregarDados();
+    const maquinas = carregarDados();
     const indice = maquinas.findIndex((m) => m.id === id);
 
     if (indice === -1) {
@@ -33,4 +33,7 @@ function removerMaquina(id) {
 // Teste
 console.log("Teste - Remover Maquina");
 removerMaquina(5); // Remove a maquina 5
-removerMaquina(999); // 
+removerMaquina(999); // tenta remover um ID inexistente
+
+
+// O .splice pega um item do array, retira e reorganiza o array a partir do item retirado.
